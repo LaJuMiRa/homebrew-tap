@@ -1,7 +1,7 @@
 # Homebrew cask for VsLike, rendered by render-cask.sh into Casks/vslike.rb of LaJuMiRa/homebrew-tap.
 cask "vslike" do
-  version "1.2.2"
-  sha256 "67ccaa4e6a88cbaf0afae3745096423ff5584459c1980f35910865884bf8435a"
+  version "1.3.0"
+  sha256 "b8e3b20cfdd69441eae8a1156fec8663fbd2b764279f2e5a146330f25c283bfb"
 
   url "https://github.com/LaJuMiRa/vslike/releases/download/v#{version}/VsLike-#{version}-arm64.zip"
   name "VsLike"
